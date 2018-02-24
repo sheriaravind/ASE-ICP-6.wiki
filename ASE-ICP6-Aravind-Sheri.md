@@ -1,5 +1,8 @@
 ASE ICP-6:
 Name - Aravind Sheri, Class_id-36, Team - 10-2
+Technical Partner: 
+Name - Sharath Koppu, Class_id-13, Team - 10-2
+Wiki Link -  https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP-%236:-Ionic-Framework
 
 Problem Statement: 
 1.Login Page with [ username, password] fields and [login] button
